@@ -1,5 +1,5 @@
 # 💫 Gautham T - Data Engineer:
-I am a data engineer proficient in Python, SQL, NumPy/Pandas, Spark (PySpark), and Databricks. <br>I am actively upskilling in Linux/Shell scripting, Docker, Snowflake, Airflow, and AWS/Azure DE tools.<br>
+I am a data engineer proficient in Python, SQL, NumPy/Pandas, Spark (PySpark), and Databricks. <br>I am actively upskilling in Linux/Shell scripting, Docker, Airflow, and AWS/Azure DE tools.<br>
 
 # 💻 Tech Stack:
 ![Databricks](https://img.shields.io/badge/Databricks-orange)
